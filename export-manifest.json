@@ -1,5 +1,5 @@
 {
-  "content_sha256": "9e0d1d2aea7232d3d7e238e3ed185adde7874c2f38fee7f67130eb82a99b468b",
+  "content_sha256": "5c2b887068698f32d748f1b1b8e1b799502174547bb0cac656f482632faa46f6",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -13,13 +13,13 @@
       "source_blob": null
     },
     {
-      "bytes": 1333,
+      "bytes": 1376,
       "mode": "100644",
       "path": ".zenodo.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "d2a962d9e574820ec4130250b966c6fcdae071de4c1b91603eb3482b1301a8fa",
-      "source_blob": "c569cbfbb582822857737ea712616c58d4850d32"
+      "sha256": "ed33ab9f5f2ee29c98e2171c5377a1d53a7b7585d3591ac9a5b0231b7c9380e0",
+      "source_blob": "edcd301c7427b2c7154a34bb3f89d46c3a126d7b"
     },
     {
       "bytes": 470,
@@ -44,17 +44,35 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "8a9d25f9c65c2b0b1acad752acf00be00c9d8494cd24028ba403b848a4d18191",
+      "sha256": "8a2c8d5eb5ea62121ab51bd33354b4250394806342818c166229384755eab087",
       "source_blob": null
     },
     {
-      "bytes": 3229,
+      "bytes": 4010,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "730e6346d52a371f906ef02cfb5f15438a6e6fc975f676cc611116638dc74a58",
-      "source_blob": "aaaaf3d77e2086ae88a71e322e4f217547ceb70c"
+      "sha256": "83c18aeb22667af8026fb0358c8e95d3e28205b0a93d0d565b589cb98f4e3e6e",
+      "source_blob": "c7f63e22aab2e08c59ce8dca24c9bc7de9fce380"
+    },
+    {
+      "bytes": 5681,
+      "mode": "100644",
+      "path": "attain.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "fbe92445f09a3262c23a7bc8b8770009149d811203cf543952ce3ee2fd67d399",
+      "source_blob": "db5f36f45d9eedd30a5ab7cf8f8259319f85e010"
+    },
+    {
+      "bytes": 7756,
+      "mode": "100644",
+      "path": "deep.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "dae1ec8916de6bb1cc2706877221654b28346af74b0c57044f7ada9c2c19cb18",
+      "source_blob": "62b2a5a6f0ffcdc332c447594fd626405916ed5a"
     },
     {
       "bytes": 469,
@@ -84,31 +102,40 @@
       "source_blob": "d714db96732ee20b4e8d7687b70c871458326634"
     },
     {
-      "bytes": 6393,
+      "bytes": 6414,
       "mode": "100644",
       "path": "isolation.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "df20aaa988db530c7225794037f620eace7f0beb9ca9df1af1bf02337f5e637e",
-      "source_blob": "a97e4160e78fa1524dd9aabfea2ede9888e29a52"
+      "sha256": "d5ca15984ff0aeedfcdefab77725d6e1c7c8139ec488aed5e79e7084904ed1c2",
+      "source_blob": "0c1a9e86bdf38de0ff53aab6b75b297effe0b36e"
     },
     {
-      "bytes": 214963,
+      "bytes": 331592,
       "mode": "100644",
       "path": "main.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "1504467b022d904ebb6421fe1e6446e16bb8595842fa4877dbf928ae8c725298",
-      "source_blob": "9a045adfae8569071b163ee6805ed3db36b2e8fe"
+      "sha256": "b03e5217fd108d615ddc01baf4319e9de4b4b8839ef730cf35407309c1159795",
+      "source_blob": "949978376201a3cc67984d43ada5cdf38fd588bf"
     },
     {
-      "bytes": 7594,
+      "bytes": 10534,
       "mode": "100644",
       "path": "main.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "18d92806fe905dff88d18b0691ffecce631a01a6bf6c06725c5df7f5533feb2d",
-      "source_blob": "e8cdb7cc14c00300b8f4de714a12825200aa8efc"
+      "sha256": "4613c55fd173690c615db95ee70d65f0e6a831eefdd6a24f50459e09739a0e55",
+      "source_blob": "4c75b4e076944568f9c5e902ab48119499334676"
+    },
+    {
+      "bytes": 13795,
+      "mode": "100644",
+      "path": "obstruction.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "e3999cfdb8c9a991aaade695d0481befd33cdc44b58e208fde8169ec98699b6c",
+      "source_blob": "9fae102f5907833fb69e64c2cbaa7d20b461732d"
     },
     {
       "bytes": 985,
@@ -127,6 +154,15 @@
       "role": "manuscript-source",
       "sha256": "0de25a4ab97fdc652eeddabff296e5ca929f9b5ecc988dfd28b3cb2fcf8cf4fe",
       "source_blob": "9f6ca934ac137d847980d26648de100f632cf4af"
+    },
+    {
+      "bytes": 11807,
+      "mode": "100644",
+      "path": "support.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "88f571cb1024379c26ec7096cc1554677c22bf147422bca0f8bfc55ddb0e568c",
+      "source_blob": "a031a9c64ea7403590996f7163a891004c74ca41"
     }
   ],
   "github": "tavisrudd/paired-division-fields",
