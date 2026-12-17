@@ -1,5 +1,5 @@
 {
-  "content_sha256": "dbbf6b8822f04b8b2d2d593361e7d76b7fb7c0376c12f00d8149636366edc750",
+  "content_sha256": "1138a2c982ca05fe1b815894d7ec0a1e7de83ba48deafc311502993e185d47b7",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "4c5551a1d742e65047c2aca2df26e8b31a321ddd31c63d065e260d171f9b5025",
+      "sha256": "8a9e3440f8118883af86344a67c2e280507483120754bf3cfb29a2e1c105f09d",
       "source_blob": null
     },
     {
@@ -173,67 +173,67 @@
       "source_blob": "a031a9c64ea7403590996f7163a891004c74ca41"
     },
     {
-      "bytes": 693634,
+      "bytes": 693935,
       "mode": "100644",
       "path": "visual_proof/guide.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "42d29f1bb38f54d5711a48a31e26560bc00a9608da22a30537d132e728443fea",
-      "source_blob": "e77c156763c9fbd33cf796ec663b22c19c89adc5"
+      "sha256": "9482cc2aa05ff0e516afbb19b042dba8781aa8fe1be05fc429ae306991eef3d6",
+      "source_blob": "dd6d1f574f0da8165f90967518bfddec8946a589"
     },
     {
-      "bytes": 14231,
+      "bytes": 14434,
       "mode": "100644",
       "path": "visual_proof/guide.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "54c6cfc997a456aa062c8aaf0be6b182eeb9b7707204bbdbbd7e426f38b52d98",
-      "source_blob": "aa31d3cd55541f25bdc98f0cc42b4fa449ec9c7f"
+      "sha256": "4b1cb8e3e25093c6762e4d682e98150ad3a8435d55a49df942600ac3aed731cd",
+      "source_blob": "9b7c2d01a3611c868c5925e4d8f6e0270ce57851"
     },
     {
-      "bytes": 163749,
+      "bytes": 174562,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "fdbfa1a91f5d6e2a2275bc3e54f9a1a9453312314d538b228f8b9afa9d5c86a2",
-      "source_blob": "504f1e8f8d22928f1a7c0953e22b01e4b40cdaa1"
+      "sha256": "65b269a077ec389e727739a8eb54536ed0c4a27cc647915890c003ec3e2fc586",
+      "source_blob": "b75d8f0d05a029043c0bd14f7b816f6205f040a7"
     },
     {
-      "bytes": 310353,
+      "bytes": 310993,
       "mode": "100644",
       "path": "visual_proof/pages/page-2.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "3cfad3797a842b94817036d07b50f43b54e390cc7724bc13922b725bc6b8f33f",
-      "source_blob": "11ea4f777d1ad5c0de65618d75d5cd3724c0cc1f"
+      "sha256": "23697a59f20f59a5e40a350860b8ba6258269eebfe2ac9719bc9bfcc6396b13d",
+      "source_blob": "b80d1ed2301bc387483cfc427011bb0ec14ffdfd"
     },
     {
-      "bytes": 315169,
+      "bytes": 320731,
       "mode": "100644",
       "path": "visual_proof/pages/page-3.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "a811dc4bd944f9915ac015aacbf1166a42437298d6f240aa0b24f58433c1d536",
-      "source_blob": "1f8e9679c9865e4d36bce8f55554efe22de5c22f"
+      "sha256": "da7a41a8dda77f9f27b87ee4053707584c52091da4a3f9343d1b72385b56d774",
+      "source_blob": "22db50a025fc04b313e1bea4f14e3b4406980751"
     },
     {
-      "bytes": 313567,
+      "bytes": 325110,
       "mode": "100644",
       "path": "visual_proof/pages/page-4.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "3ac6e6b468ed3eba0ed34cb70fb1ed586eb0a6907734a08bfa4837dcadfed4aa",
-      "source_blob": "b7d6c4578d7839722854ad1c975e4e60e6734cbb"
+      "sha256": "f6348572c213bf9aa3dda908bc3200b5d6841ea55f4a985fb45a9ff404abe2b6",
+      "source_blob": "5f8b84bcc3330f128916fc432edf7b6edd87a1f7"
     },
     {
-      "bytes": 275231,
+      "bytes": 283888,
       "mode": "100644",
       "path": "visual_proof/pages/page-5.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "a114d57bbe99e825a9bb826059587da576099a47d219ddcd33c14730f986be29",
-      "source_blob": "eb692e20f4ef7109c4446fee0a72ce12790f905a"
+      "sha256": "f7d4b5279ee6972984aa4608110edc15adb7b574a0c5d23879d001cda46289c0",
+      "source_blob": "226589f35a222bd79acd47716efcabc3a3d7ea26"
     }
   ],
   "github": "tavisrudd/paired-division-fields",
